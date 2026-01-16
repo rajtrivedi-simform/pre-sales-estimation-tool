@@ -1,7 +1,7 @@
 services:
   backend:
     build:
-      context: https://github.com/connect-raj/pre-sales-estimator.git#main
+      context: https://github.com/simform-git/pre-sales-estimator-backend.git#main
     container_name: pre-sales-estimator
     volumes:
       - shared-uploads:/shared/uploads
@@ -14,7 +14,7 @@ services:
 
   frontend:
     build:
-      context: https://github.com/connect-raj/pre-sales-frontend.git#main
+      context: https://github.com/simform-git/pre-sales-estimator-frontend.git#main
     container_name: pre-sales-estimator-frontend
     volumes:
       - shared-uploads:/shared/uploads
@@ -27,7 +27,7 @@ services:
 
   python-service:
     build:
-      context: https://github.com/connect-raj/pre-sales-processing-pipeline.git#main
+      context: https://github.com/simform-git/pre-sales-estimator-processing-pipeline.git#main
     container_name: python-service
     volumes:
       - shared-uploads:/shared/uploads
